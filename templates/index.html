@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}首页 - 我的博客{% endblock %}
+
+{% block content %}
+<div class="container">
+
+  <!-- 页面标题 -->
+  <div class="page-header">
+    <h1>最新文章</h1>
+    <p>分享技术与生活</p>
+  </div>
+
+  {% if articles %}
+  <div class="article-list">
+    {% for article in articles %}
+    <article class="article-card">
+      <!-- 日期和标签 -->
+      <div class="article-meta">
+        <span class="date">📅 {{ article.date }}</span>
+        <div class="tags">
+          {% for tag in article.tags %}
+          <span class="tag">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      <!-- 标题 -->
+      <h2 class="article-title">
+        <a href="/article/{{ article.id }}">{{ article.title }}</a>
+      </h2>
+      <!-- 摘要 -->
+      <p class="article-summary">{{ article.summary }}</p>
+      <a href="/article/{{ article.id }}" class="read-more">阅读全文 →</a>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% else %}
+  <!-- 没有文章时的提示 -->
+  <div class="empty-state">
+    <p>还没有文章，<a href="/admin">去写第一篇吧！</a></p>
+  </div>
+  {% endif %}
+
+</div>
+{% endblock %}

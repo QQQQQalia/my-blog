@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "欢迎来到我的博客",
+    "date": "2026-04-01",
+    "summary": "这是我的第一篇博客文章，介绍这个博客的用途和我的写作计划。",
+    "tags": [
+      "随笔",
+      "生活"
+    ],
+    "content": "<p>欢迎来到我的个人博客！</p><p>在这里，我会分享技术学习心得、项目经验以及日常思考。希望这些内容对你有所帮助。</p><h2>博客主题</h2><ul><li>Python / Flask 开发</li><li>前端技术</li><li>学习笔记</li></ul><p>感谢你的到来，欢迎常来看看！</p>"
+  },
+  {
+    "id": 2,
+    "title": "Flask 快速入门",
+    "date": "2026-04-05",
+    "summary": "Flask 是一个轻量级 Python Web 框架，本文介绍如何快速搭建一个 Flask 应用。",
+    "tags": [
+      "Python",
+      "Flask",
+      "教程"
+    ],
+    "content": "<p>Flask 是一个轻量级的 Python Web 框架，非常适合快速开发小型项目。</p><h2>安装</h2><pre><code>pip install flask</code></pre><h2>最简单的应用</h2><pre><code>from flask import Flask\napp = Flask(__name__)\n\n@app.route('/')\ndef hello():\n    return 'Hello, World!'\n\nif __name__ == '__main__':\n    app.run(debug=True)</code></pre><p>运行后访问 <code>http://127.0.0.1:5000</code> 即可看到结果。</p><h2>总结</h2><p>Flask 的核心概念就是路由和视图函数，掌握这两点就能构建大多数 Web 应用。</p>"
+  },
+  {
+    "id": 3,
+    "title": "test",
+    "date": "2026-04-08",
+    "content": "12312312",
+    "tags": [
+      "123"
+    ],
+    "summary": "test"
+  }
+]

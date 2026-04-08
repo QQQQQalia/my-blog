@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}{{ article.title }} - 我的博客{% endblock %}
+
+{% block content %}
+<div class="container">
+  <article class="article-detail">
+
+    <!-- 文章头部：标题、日期、标签 -->
+    <header class="article-header">
+      <h1>{{ article.title }}</h1>
+      <div class="article-meta">
+        <span class="date">📅 {{ article.date }}</span>
+        <div class="tags">
+          {% for tag in article.tags %}
+          <span class="tag">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    </header>
+
+    <!-- 文章正文，使用 safe 过滤器渲染 HTML 内容 -->
+    <div class="article-content">
+      {{ article.content | safe }}
+    </div>
+
+    <!-- 底部返回链接 -->
+    <footer class="article-footer">
+      <a href="/" class="back-link">← 返回首页</a>
+    </footer>
+
+  </article>
+</div>
+{% endblock %}

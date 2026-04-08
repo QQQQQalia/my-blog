@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}写文章 - 我的博客{% endblock %}
+
+{% block content %}
+<div class="container">
+  <div class="admin-page">
+    <h1>写新文章</h1>
+
+    <form id="article-form" class="article-form">
+
+      <!-- 标题 -->
+      <div class="form-group">
+        <label for="title">标题 *</label>
+        <input type="text" id="title" placeholder="文章标题" required>
+      </div>
+
+      <!-- 摘要 -->
+      <div class="form-group">
+        <label for="summary">摘要 *</label>
+        <input type="text" id="summary" placeholder="一句话描述文章内容" required>
+      </div>
+
+      <!-- 标签 -->
+      <div class="form-group">
+        <label for="tags">标签（逗号分隔）</label>
+        <input type="text" id="tags" placeholder="例如：Python, 教程, 技术">
+      </div>
+
+      <!-- 正文，支持 HTML -->
+      <div class="form-group">
+        <label for="content">正文（支持 HTML）*</label>
+        <textarea id="content" rows="15"
+          placeholder="在这里写文章内容，支持 HTML 标签&#10;例如：&lt;p&gt;段落&lt;/p&gt;、&lt;h2&gt;标题&lt;/h2&gt;、&lt;pre&gt;&lt;code&gt;代码&lt;/code&gt;&lt;/pre&gt;"
+          required></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-submit">发布文章</button>
+      </div>
+    </form>
+
+    <!-- 成功/失败提示 -->
+    <div id="message" class="message hidden"></div>
+
+  </div>
+</div>
+{% endblock %}
